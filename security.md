@@ -202,4 +202,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Mount & Blade II: Bannerlord · Updated 2026-12-31 · Shared under the MIT License*
+*Mount & Blade II: Bannerlord · Updated 2027-01-01 · Shared under the MIT License*
